@@ -101,7 +101,7 @@ const VAT_RATE = 0.075; // 7.5% VAT
 
 // WhatsApp merchant configuration (digits only, include country code e.g. 2348012345678)
 const WHATSAPP_CONFIG = {
-  merchantNumber: "2348055693966",
+  merchantNumber: "2349029387204",
 };
 
 function buildWhatsAppOrderUrl({ name, phone, email, items, total }) {
