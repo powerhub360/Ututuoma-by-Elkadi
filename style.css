@@ -1,0 +1,113 @@
+/* ==========================================================================
+   Ututuóma™ — Custom Stylesheet (style.css)
+   Isolated from index.html; complements Tailwind CSS utility classes.
+   ========================================================================== */
+
+/* ---------- Keyframe Animations ---------- */
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes gentlePulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes floatSteam {
+  0% {
+    transform: translateY(0) scaleX(1);
+    opacity: 0.65;
+  }
+  50% {
+    transform: translateY(-6px) scaleX(1.04);
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(-12px) scaleX(0.95);
+    opacity: 0;
+  }
+}
+
+/* ---------- Animation Utility Classes ---------- */
+.sunburst-spin {
+  animation: slowSpin 120s linear infinite;
+}
+
+.sun-pulse {
+  animation: gentlePulse 4.5s ease-in-out infinite;
+}
+
+.steam-1 {
+  animation: floatSteam 3s ease-in-out infinite;
+}
+
+.steam-2 {
+  animation: floatSteam 3s ease-in-out 1s infinite;
+}
+
+.steam-3 {
+  animation: floatSteam 3s ease-in-out 2s infinite;
+}
+
+/* ---------- Section Dividers ---------- */
+.zigzag-border {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(31, 20, 14, 0.12),
+    transparent
+  );
+}
+
+.zigzag-border-footer {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(229, 162, 48, 0.45),
+    transparent
+  );
+}
+
+/* ---------- Scroll Reveal ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Cart Drawer Scrollbar ---------- */
+.custom-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(31, 20, 14, 0.2);
+  border-radius: 9999px;
+}

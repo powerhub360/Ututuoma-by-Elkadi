@@ -1,0 +1,1624 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ututuóma™ — Traditional Nigerian Pap</title>
+    <meta
+      name="description"
+      content="Ututuóma™ Traditional Nigerian Pap — Stone-milled, sun-ripened corn pap crafted by Elkadi Refreshers for smooth, nourishing mornings."
+    />
+
+    <!-- Google Fonts: Fraunces (Display Serif) & Plus Jakarta Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: {
+                DEFAULT: "#FAF7F2",
+                dark: "#F1EBE1",
+                card: "#FFFFFF",
+              },
+              terracotta: {
+                DEFAULT: "#B8431B",
+                light: "#D45A2C",
+                dark: "#943312",
+              },
+              amber: {
+                sun: "#E5A230",
+                gold: "#F0BC56",
+              },
+              espresso: {
+                DEFAULT: "#1F140E",
+                mid: "#524036",
+                soft: "#7A6558",
+              },
+            },
+            fontFamily: {
+              display: ['"Fraunces"', "Georgia", "serif"],
+              sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
+            },
+            boxShadow: {
+              warm: "0 8px 30px -12px rgba(31, 20, 14, 0.08)",
+              "warm-lg": "0 24px 60px -20px rgba(31, 20, 14, 0.14)",
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Isolated Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Paystack Inline Checkout SDK -->
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+  </head>
+  <body
+    class="bg-cream text-espresso font-sans antialiased overflow-x-hidden selection:bg-amber-gold/40 selection:text-espresso"
+  >
+    <!-- ==================== 1. STICKY NAVIGATION BAR ==================== -->
+    <header
+      id="navbar"
+      class="sticky top-0 z-40 w-full bg-cream/80 backdrop-blur-xl border-b border-espresso/[0.07] transition-all duration-300"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 sm:h-20 flex items-center justify-between"
+      >
+        <!-- Brand Emblem & Name -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          <div
+            class="w-11 h-11 rounded-full bg-cream-dark border-2 border-terracotta/40 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform"
+          >
+            <!-- Compact SVG Sun & Bowl Icon -->
+            <svg
+              viewBox="0 0 48 48"
+              class="w-8 h-8"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 22C12 15.3726 17.3726 10 24 10C30.6274 10 36 15.3726 36 22"
+                fill="#F4C453"
+              />
+              <line
+                x1="24"
+                y1="4"
+                x2="24"
+                y2="8"
+                stroke="#EBA834"
+                stroke-width="2.5"
+                stroke-linecap="round"
+              />
+              <line
+                x1="12"
+                y1="9"
+                x2="14.5"
+                y2="11.5"
+                stroke="#EBA834"
+                stroke-width="2.5"
+                stroke-linecap="round"
+              />
+              <line
+                x1="36"
+                y1="9"
+                x2="33.5"
+                y2="11.5"
+                stroke="#EBA834"
+                stroke-width="2.5"
+                stroke-linecap="round"
+              />
+              <path
+                d="M9 24H39C39 33 32.5 39 24 39C15.5 39 9 33 9 24Z"
+                fill="#C44E1D"
+                stroke="#3B2010"
+                stroke-width="2"
+              />
+              <path
+                d="M13 24C13 26 35 26 35 24"
+                stroke="#FFFBF2"
+                stroke-width="2.5"
+                stroke-linecap="round"
+              />
+              <path
+                d="M15 30L19 33L24 30L29 33L33 30"
+                stroke="#F4C453"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span
+              class="font-display font-bold text-xl sm:text-2xl text-terracotta tracking-tight"
+              >Ututuóma<sup
+                class="text-xs font-sans font-semibold text-espresso ml-0.5"
+                >™</sup
+              ></span
+            >
+            <span
+              class="block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.18em] text-espresso-mid"
+              >Traditional Pap</span
+            >
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav
+          class="hidden lg:flex items-center gap-7 text-sm font-semibold text-espresso-mid"
+        >
+          <a href="#heritage" class="hover:text-terracotta transition-colors"
+            >Our Heritage</a
+          >
+          <a href="#why" class="hover:text-terracotta transition-colors"
+            >Why Ututuóma</a
+          >
+          <a href="#prepare" class="hover:text-terracotta transition-colors"
+            >How to Prepare</a
+          >
+          <a href="#packs" class="hover:text-terracotta transition-colors"
+            >Product Packs</a
+          >
+          <a href="#contact" class="hover:text-terracotta transition-colors"
+            >Contact</a
+          >
+        </nav>
+
+        <!-- Actions: Cart + Order Now + Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
+          <!-- Cart Button -->
+          <button
+            id="openCartBtn"
+            type="button"
+            aria-label="Open order bag"
+            class="relative p-2.5 rounded-full bg-cream-dark hover:bg-amber-gold/40 text-espresso transition-colors focus:outline-none focus:ring-2 focus:ring-terracotta"
+          >
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"
+              />
+            </svg>
+            <span
+              id="cartBadge"
+              class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-terracotta text-cream text-[11px] font-bold flex items-center justify-center shadow"
+              >0</span
+            >
+          </button>
+
+          <!-- Primary Order Now CTA -->
+          <a
+            href="#packs"
+            class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-terracotta hover:bg-terracotta-dark text-cream text-sm font-bold shadow-warm transition-all hover:-translate-y-0.5"
+          >
+            Order Now
+            <svg
+              class="w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M13 7l5 5m0 0l-5 5m5-5H6"
+              />
+            </svg>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            class="lg:hidden p-2.5 rounded-xl bg-cream-dark text-espresso hover:bg-amber-gold/40 transition-colors"
+          >
+            <svg
+              id="menuIconOpen"
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+            <svg
+              id="menuIconClose"
+              class="w-6 h-6 hidden"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Dropdown -->
+      <div
+        id="mobileMenu"
+        class="hidden lg:hidden border-t border-espresso/10 bg-cream-card px-4 pt-3 pb-5 space-y-2 shadow-lg"
+      >
+        <a
+          href="#heritage"
+          class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-espresso hover:bg-cream-dark"
+          >Our Heritage</a
+        >
+        <a
+          href="#why"
+          class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-espresso hover:bg-cream-dark"
+          >Why Ututuóma</a
+        >
+        <a
+          href="#prepare"
+          class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-espresso hover:bg-cream-dark"
+          >How to Prepare</a
+        >
+        <a
+          href="#packs"
+          class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-espresso hover:bg-cream-dark"
+          >Product Packs</a
+        >
+        <a
+          href="#contact"
+          class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-espresso hover:bg-cream-dark"
+          >Contact</a
+        >
+        <a
+          href="#packs"
+          class="mobile-nav-link block text-center mt-3 px-5 py-3 rounded-full bg-terracotta text-cream font-bold shadow"
+          >Order Now</a
+        >
+      </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section
+      id="top"
+      class="relative pt-12 pb-20 sm:pt-20 sm:pb-28 overflow-hidden bg-gradient-to-b from-cream via-cream to-cream-dark/50"
+    >
+      <!-- Ambient Radial Warm Glow -->
+      <div
+        class="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[520px] bg-amber-gold/15 blur-3xl rounded-full"
+      ></div>
+
+      <!-- Subtle Rotating Sunburst Background SVG -->
+      <div
+        class="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 w-[780px] h-[780px] sm:w-[980px] sm:h-[980px] opacity-[0.12]"
+      >
+        <svg
+          viewBox="-300 -300 600 600"
+          class="w-full h-full sunburst-spin"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <g>
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#F4C453"
+              transform="rotate(0)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#F4C453"
+              transform="rotate(20)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#EBA834"
+              transform="rotate(40)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#F4C453"
+              transform="rotate(60)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#EBA834"
+              transform="rotate(80)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#F4C453"
+              transform="rotate(100)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#EBA834"
+              transform="rotate(120)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#F4C453"
+              transform="rotate(140)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#EBA834"
+              transform="rotate(160)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#F4C453"
+              transform="rotate(180)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#EBA834"
+              transform="rotate(200)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#F4C453"
+              transform="rotate(220)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#EBA834"
+              transform="rotate(240)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#F4C453"
+              transform="rotate(260)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#EBA834"
+              transform="rotate(280)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#F4C453"
+              transform="rotate(300)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#EBA834"
+              transform="rotate(320)"
+            />
+            <path
+              d="M0,-280 L18,-40 L0,0 L-18,-40 Z"
+              fill="#F4C453"
+              transform="rotate(340)"
+            />
+          </g>
+        </svg>
+      </div>
+
+      <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <!-- Pill Tagline -->
+        <div
+          class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/80 backdrop-blur-sm border border-espresso/10 text-espresso-mid text-xs font-semibold tracking-wide shadow-sm mb-8"
+        >
+          <span class="w-1.5 h-1.5 rounded-full bg-terracotta sun-pulse"></span>
+          A Warm, Wholesome Start to Every Morning
+        </div>
+
+        <!-- Bespoke Hero Brand Emblem Lockup (Modernized) -->
+        <div class="mx-auto max-w-lg mb-8 px-2">
+          <div
+            class="relative bg-white/85 backdrop-blur-md border border-espresso/[0.08] rounded-[2rem] p-6 sm:p-8 shadow-warm-lg"
+          >
+            <div
+              class="text-[10px] sm:text-[11px] font-semibold tracking-[0.32em] uppercase text-espresso-soft mb-2"
+            >
+              Traditional Nigerian Pap
+            </div>
+
+            <!-- Rising Sun + Ornate Wordmark + Steaming Carved Bowl SVG -->
+            <svg
+              viewBox="0 0 560 220"
+              class="w-full h-auto"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Ututuóma Traditional Nigerian Pap Emblem"
+            >
+              <!-- Sun Rays -->
+              <g stroke="#EBA834" stroke-width="3" stroke-linecap="round">
+                <line x1="280" y1="8" x2="280" y2="34" />
+                <line x1="248" y1="14" x2="256" y2="38" />
+                <line x1="312" y1="14" x2="304" y2="38" />
+                <line x1="216" y1="26" x2="232" y2="48" />
+                <line x1="344" y1="26" x2="328" y2="48" />
+                <line x1="186" y1="45" x2="210" y2="62" />
+                <line x1="374" y1="45" x2="350" y2="62" />
+              </g>
+              <!-- Half Sun -->
+              <path
+                d="M238 72C238 48.8 256.8 30 280 30C303.2 30 322 48.8 322 72Z"
+                fill="#F4C453"
+              />
+              <path
+                d="M248 72C248 54.3 262.3 40 280 40C297.7 40 312 54.3 312 72Z"
+                fill="#EBA834"
+                opacity="0.55"
+              />
+
+              <!-- Decorative Wordmark -->
+              <text
+                x="280"
+                y="122"
+                text-anchor="middle"
+                font-family="Fraunces, Georgia, serif"
+                font-weight="800"
+                font-size="68"
+                fill="#C44E1D"
+                stroke="#3B2010"
+                stroke-width="2"
+                paint-order="stroke"
+              >
+                Ututuóma
+              </text>
+              <text
+                x="466"
+                y="88"
+                font-family="Plus Jakarta Sans, sans-serif"
+                font-weight="700"
+                font-size="13"
+                fill="#3B2010"
+              >
+                TM
+              </text>
+
+              <!-- Left Corn / Leaf Stalk Accent -->
+              <g transform="translate(88, 148) rotate(-25)">
+                <ellipse
+                  cx="0"
+                  cy="0"
+                  rx="11"
+                  ry="24"
+                  fill="#F4C453"
+                  stroke="#3B2010"
+                  stroke-width="2"
+                />
+                <path
+                  d="M-8 -8L8 -8M-10 0L10 0M-8 8L8 8M0 -22L0 22"
+                  stroke="#C44E1D"
+                  stroke-width="1.4"
+                  opacity="0.65"
+                />
+                <path
+                  d="M-12 22C-16 6 -6 -6 -10 -12C-2 2 2 14 -12 22Z"
+                  fill="#EBA834"
+                  stroke="#3B2010"
+                  stroke-width="1.5"
+                />
+              </g>
+              <!-- Right Corn / Leaf Stalk Accent -->
+              <g transform="translate(472, 148) rotate(25)">
+                <ellipse
+                  cx="0"
+                  cy="0"
+                  rx="11"
+                  ry="24"
+                  fill="#F4C453"
+                  stroke="#3B2010"
+                  stroke-width="2"
+                />
+                <path
+                  d="M-8 -8L8 -8M-10 0L10 0M-8 8L8 8M0 -22L0 22"
+                  stroke="#C44E1D"
+                  stroke-width="1.4"
+                  opacity="0.65"
+                />
+                <path
+                  d="M12 22C16 6 6 -6 10 -12C2 2 -2 14 12 22Z"
+                  fill="#EBA834"
+                  stroke="#3B2010"
+                  stroke-width="1.5"
+                />
+              </g>
+
+              <!-- Steaming Lines -->
+              <path
+                class="steam-1"
+                d="M264 150C259 142 269 136 264 128"
+                stroke="#EBA834"
+                stroke-width="3"
+                stroke-linecap="round"
+                fill="none"
+              />
+              <path
+                class="steam-2"
+                d="M280 148C275 138 285 132 280 122"
+                stroke="#D96528"
+                stroke-width="3"
+                stroke-linecap="round"
+                fill="none"
+              />
+              <path
+                class="steam-3"
+                d="M296 150C291 142 301 136 296 128"
+                stroke="#EBA834"
+                stroke-width="3"
+                stroke-linecap="round"
+                fill="none"
+              />
+
+              <!-- Carved Wooden Bowl of Hot Pap -->
+              <g transform="translate(280, 158)">
+                <ellipse
+                  cx="0"
+                  cy="0"
+                  rx="52"
+                  ry="12"
+                  fill="#FFFBF2"
+                  stroke="#3B2010"
+                  stroke-width="2.5"
+                />
+                <ellipse cx="0" cy="0" rx="34" ry="6" fill="#F6E9CE" />
+                <path
+                  d="M12 -2L44 -20"
+                  stroke="#7A4A2B"
+                  stroke-width="7"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M12 -2L44 -20"
+                  stroke="#3B2010"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M-52 0C-52 30 -32 48 0 48C32 48 52 30 52 0C52 8 28 12 0 12C-28 12 -52 8 -52 0Z"
+                  fill="#B55A2A"
+                  stroke="#3B2010"
+                  stroke-width="2.5"
+                />
+                <path
+                  d="M-40 20L-30 28L-20 20L-10 28L0 20L10 28L20 20L30 28L40 20"
+                  stroke="#F4C453"
+                  stroke-width="2.2"
+                  fill="none"
+                  stroke-linejoin="round"
+                />
+                <ellipse
+                  cx="0"
+                  cy="48"
+                  rx="22"
+                  ry="5"
+                  fill="#7A4A2B"
+                  stroke="#3B2010"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Hero Headline & Subheadline -->
+        <h1
+          class="font-display font-semibold text-4xl sm:text-5xl lg:text-[4rem] text-espresso leading-[1.08] tracking-[-0.025em] mb-6"
+        >
+          Pure Joy in Every
+          <span class="text-terracotta italic font-medium">Steaming Bowl.</span>
+        </h1>
+        <p
+          class="max-w-xl mx-auto text-base sm:text-lg text-espresso-mid leading-relaxed mb-10 font-normal"
+        >
+          Crafted from stone-milled, sun-ripened whole corn and naturally
+          fermented the time-honored Nigerian way for a silky-smooth, lump-free
+          morning ritual.
+        </p>
+
+        <!-- Hero CTAs -->
+        <div
+          class="flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-12"
+        >
+          <a
+            href="#packs"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-espresso hover:bg-terracotta text-cream font-semibold text-sm tracking-wide shadow-warm transition-all duration-300 hover:-translate-y-0.5"
+          >
+            Explore Packs
+            <svg
+              class="w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </a>
+          <a
+            href="#prepare"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-white hover:bg-cream-dark text-espresso border border-espresso/15 font-semibold text-sm tracking-wide transition-all duration-300 hover:-translate-y-0.5"
+          >
+            See How to Prepare
+          </a>
+        </div>
+
+        <!-- Trust Badges -->
+        <div
+          class="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs font-medium tracking-wide text-espresso-soft"
+        >
+          <span class="inline-flex items-center gap-2">
+            <span
+              class="w-5 h-5 rounded-full bg-amber-gold/40 text-terracotta flex items-center justify-center"
+              >✓</span
+            >
+            100% Natural Grain
+          </span>
+          <span class="inline-flex items-center gap-2">
+            <span
+              class="w-5 h-5 rounded-full bg-amber-gold/40 text-terracotta flex items-center justify-center"
+              >✓</span
+            >
+            No Preservatives
+          </span>
+          <span class="inline-flex items-center gap-2">
+            <span
+              class="w-5 h-5 rounded-full bg-amber-gold/40 text-terracotta flex items-center justify-center"
+              >✓</span
+            >
+            Smooth &amp; Silky Texture
+          </span>
+          <span class="inline-flex items-center gap-2">
+            <span
+              class="w-5 h-5 rounded-full bg-amber-gold/40 text-terracotta flex items-center justify-center"
+              >✓</span
+            >
+            Proudly Made in Nigeria
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Geometric Carved Bowl Zigzag Divider -->
+    <div class="zigzag-border" aria-hidden="true"></div>
+
+    <!-- ==================== 3. OUR HERITAGE & STORY ==================== -->
+    <section id="heritage" class="py-16 sm:py-24 bg-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <!-- Editorial Visual Card -->
+          <div class="lg:col-span-5 reveal">
+            <div
+              class="relative rounded-3xl bg-cream-dark border-2 border-espresso/10 p-6 sm:p-8 shadow-warm"
+            >
+              <div
+                class="absolute -top-4 -left-4 w-20 h-20 rounded-2xl bg-amber-gold/30 -z-10"
+              ></div>
+              <div
+                class="rounded-2xl bg-espresso text-cream p-7 sm:p-9 relative overflow-hidden"
+              >
+                <div
+                  class="text-amber-gold font-display text-6xl leading-none mb-2 opacity-60"
+                >
+                  “
+                </div>
+                <p class="font-display text-2xl sm:text-3xl leading-snug mb-5">
+                  Ututuóma means a
+                  <span class="text-amber-gold italic">“Good Morning”</span> —
+                  the warmth of a rising sun and a steaming bowl shared at the
+                  family table.
+                </p>
+                <div
+                  class="flex items-center gap-3 text-sm text-cream/80 font-medium border-t border-cream/15 pt-4"
+                >
+                  <span class="w-8 h-0.5 bg-amber-sun"></span>
+                  Rooted in Heritage, Refined for Today
+                </div>
+              </div>
+              <!-- Small stats row -->
+              <div class="grid grid-cols-3 gap-3 mt-5 text-center">
+                <div
+                  class="bg-cream-card rounded-2xl p-3 border border-espresso/10"
+                >
+                  <div class="font-display font-bold text-xl text-terracotta">
+                    100%
+                  </div>
+                  <div class="text-[11px] font-semibold text-espresso-mid">
+                    Whole Corn
+                  </div>
+                </div>
+                <div
+                  class="bg-cream-card rounded-2xl p-3 border border-espresso/10"
+                >
+                  <div class="font-display font-bold text-xl text-terracotta">
+                    0%
+                  </div>
+                  <div class="text-[11px] font-semibold text-espresso-mid">
+                    Additives
+                  </div>
+                </div>
+                <div
+                  class="bg-cream-card rounded-2xl p-3 border border-espresso/10"
+                >
+                  <div class="font-display font-bold text-xl text-terracotta">
+                    3 min
+                  </div>
+                  <div class="text-[11px] font-semibold text-espresso-mid">
+                    Quick Prep
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Story Copy -->
+          <div class="lg:col-span-7 reveal space-y-5">
+            <div
+              class="inline-block text-xs font-bold uppercase tracking-[0.22em] text-terracotta"
+            >
+              Our Heritage &amp; Story
+            </div>
+            <h2
+              class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-espresso leading-tight"
+            >
+              From Nigerian Kitchens to Every Modern Table
+            </h2>
+            <p class="text-base sm:text-lg text-espresso-mid leading-relaxed">
+              For generations across Nigeria, a steaming bowl of freshly
+              prepared pap (<em>akamu</em>, <em>ogi</em>, or <em>koko</em>) has
+              been the comforting heartbeat of the morning—served alongside
+              crisp akara, warm moimoi, or sweet milk and honey.
+            </p>
+            <p class="text-base sm:text-lg text-espresso-mid leading-relaxed">
+              At <strong class="text-espresso">Ututuóma™</strong>, crafted by
+              <strong class="text-espresso">Elkadi Refreshers</strong> in Port
+              Harcourt, we preserve that authentic tangy aroma and velvety
+              consistency while applying strict, modern food-safety standards.
+              Every batch starts with carefully sorted, sun-ripened corn, washed
+              in clean filtered water, stone-milled fine, naturally fermented,
+              and hygienically sealed to lock in freshness.
+            </p>
+            <div class="pt-3 flex flex-wrap gap-4">
+              <div
+                class="flex items-center gap-3 bg-cream-dark/70 rounded-2xl px-4 py-3 border border-espresso/10"
+              >
+                <div
+                  class="w-10 h-10 rounded-xl bg-terracotta/15 text-terracotta flex items-center justify-center font-bold"
+                >
+                  🌾
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-espresso">
+                    Clean Sourcing
+                  </div>
+                  <div class="text-xs text-espresso-mid">
+                    Locally grown Nigerian grain
+                  </div>
+                </div>
+              </div>
+              <div
+                class="flex items-center gap-3 bg-cream-dark/70 rounded-2xl px-4 py-3 border border-espresso/10"
+              >
+                <div
+                  class="w-10 h-10 rounded-xl bg-amber-sun/25 text-espresso flex items-center justify-center font-bold"
+                >
+                  ✨
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-espresso">
+                    Hygienic Milling
+                  </div>
+                  <div class="text-xs text-espresso-mid">
+                    Sealed for everyday confidence
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. WHY UTUTUÓMA (4 FEATURE CARDS) ==================== -->
+    <section
+      id="why"
+      class="py-16 sm:py-24 bg-cream-dark/60 border-y border-espresso/10"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <div
+            class="text-xs font-bold uppercase tracking-[0.22em] text-terracotta mb-2"
+          >
+            Why Choose Us
+          </div>
+          <h2
+            class="font-display font-bold text-3xl sm:text-4xl text-espresso mb-4"
+          >
+            Wholesome Goodness in Every Scoop
+          </h2>
+          <p class="text-espresso-mid text-base sm:text-lg">
+            Thoughtfully prepared so you enjoy traditional taste, smooth
+            texture, and dependable purity every single morning.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card 1 -->
+          <div
+            class="reveal bg-cream-card rounded-3xl p-7 border border-espresso/10 shadow-warm hover:-translate-y-1 transition-all"
+          >
+            <div
+              class="w-14 h-14 rounded-2xl bg-amber-gold/25 border border-amber-sun/40 flex items-center justify-center mb-5 text-terracotta"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+              >
+                <circle cx="12" cy="12" r="4" fill="#F4C453" stroke="#C44E1D" />
+                <path
+                  stroke-linecap="round"
+                  d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"
+                />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-espresso mb-2">
+              Sun-Ripened Whole Corn
+            </h3>
+            <p class="text-sm text-espresso-mid leading-relaxed">
+              Selected from trusted Nigerian farms and harvested at peak
+              sweetness for natural nourishment and vibrant aroma.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="reveal bg-cream-card rounded-3xl p-7 border border-espresso/10 shadow-warm hover:-translate-y-1 transition-all"
+          >
+            <div
+              class="w-14 h-14 rounded-2xl bg-terracotta/10 border border-terracotta/25 flex items-center justify-center mb-5 text-terracotta"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 3v1m0 16v1m8-9h1M3 12H2m15.364-6.364l.707-.707M5.929 18.071l-.707.707M17.364 17.364l.707.707M5.929 5.929l-.707-.707"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M8 14c0-2.5 2-4.5 4-6 2 1.5 4 3.5 4 6a4 4 0 11-8 0z"
+                  fill="#F4C453"
+                  stroke="#C44E1D"
+                />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-espresso mb-2">
+              Naturally Fermented
+            </h3>
+            <p class="text-sm text-espresso-mid leading-relaxed">
+              Patient, controlled fermentation develops that signature
+              tangy-rich flavor while making it gentle on digestion.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="reveal bg-cream-card rounded-3xl p-7 border border-espresso/10 shadow-warm hover:-translate-y-1 transition-all"
+          >
+            <div
+              class="w-14 h-14 rounded-2xl bg-amber-gold/25 border border-amber-sun/40 flex items-center justify-center mb-5 text-terracotta"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M4 11h16c0 4.5-3.5 8-8 8s-8-3.5-8-8z"
+                  fill="#F6E9CE"
+                  stroke="#3B2010"
+                />
+                <path
+                  stroke-linecap="round"
+                  d="M7 11c1.5-1.5 3.5 1.5 5 0s3.5-1.5 5 0"
+                  stroke="#C44E1D"
+                />
+                <path
+                  stroke-linecap="round"
+                  d="M9 6c-.5 1 .5 1.5 0 2.5M12 5c-.5 1 .5 1.5 0 2.5M15 6c-.5 1 .5 1.5 0 2.5"
+                  stroke="#EBA834"
+                />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-espresso mb-2">
+              Silky-Smooth &amp; Lump-Free
+            </h3>
+            <p class="text-sm text-espresso-mid leading-relaxed">
+              Ultra-fine sieving ensures your pap dissolves effortlessly into a
+              creamy, velvety finish every single time.
+            </p>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="reveal bg-cream-card rounded-3xl p-7 border border-espresso/10 shadow-warm hover:-translate-y-1 transition-all"
+          >
+            <div
+              class="w-14 h-14 rounded-2xl bg-terracotta/10 border border-terracotta/25 flex items-center justify-center mb-5 text-terracotta"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                  fill="#F4C453"
+                  stroke="#C44E1D"
+                />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-espresso mb-2">
+              Hygienically Packaged
+            </h3>
+            <p class="text-sm text-espresso-mid leading-relaxed">
+              Prepared in a clean facility and sealed in moisture-resistant
+              packs so it stays fresh on your kitchen shelf.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. INTERACTIVE "HOW TO PREPARE" GUIDE ==================== -->
+    <section id="prepare" class="py-16 sm:py-24 bg-cream">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+          <div
+            class="text-xs font-bold uppercase tracking-[0.22em] text-terracotta mb-2"
+          >
+            Step-by-Step Guide
+          </div>
+          <h2
+            class="font-display font-bold text-3xl sm:text-4xl text-espresso mb-4"
+          >
+            How to Prepare the Perfect Bowl
+          </h2>
+          <p class="text-espresso-mid text-base sm:text-lg">
+            Choose your favorite morning style below for exact measurements,
+            simple steps, and a serving timer.
+          </p>
+        </div>
+
+        <!-- Interactive Recipe Tabs -->
+        <div
+          class="flex flex-wrap justify-center gap-3 mb-10 reveal"
+          role="tablist"
+          aria-label="Pap preparation recipes"
+        >
+          <button
+            type="button"
+            data-recipe="classic"
+            class="recipe-tab px-5 py-3 rounded-full text-sm font-bold transition-all bg-terracotta text-cream shadow-warm"
+          >
+            Classic Hot Pap
+          </button>
+          <button
+            type="button"
+            data-recipe="creamy"
+            class="recipe-tab px-5 py-3 rounded-full text-sm font-bold transition-all bg-cream-dark text-espresso hover:bg-amber-gold/40"
+          >
+            Creamy Milk &amp; Honey
+          </button>
+          <button
+            type="button"
+            data-recipe="spiced"
+            class="recipe-tab px-5 py-3 rounded-full text-sm font-bold transition-all bg-cream-dark text-espresso hover:bg-amber-gold/40"
+          >
+            Protein-Rich Spiced Pap
+          </button>
+        </div>
+
+        <!-- Recipe Content Card -->
+        <div
+          class="reveal bg-cream-card rounded-3xl border-2 border-espresso/10 shadow-warm p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-start"
+        >
+          <!-- Steps -->
+          <div class="lg:col-span-7 space-y-5">
+            <div
+              class="flex items-center justify-between flex-wrap gap-2 border-b border-espresso/10 pb-4"
+            >
+              <h3
+                id="recipeTitle"
+                class="font-display font-bold text-2xl sm:text-3xl text-espresso"
+              >
+                Classic Hot Pap
+              </h3>
+              <span
+                id="recipeBadge"
+                class="px-3.5 py-1 rounded-full bg-amber-gold/30 text-espresso text-xs font-bold"
+                >Serves 1–2</span
+              >
+            </div>
+            <p id="recipeDesc" class="text-espresso-mid text-sm sm:text-base">
+              The timeless, comforting Nigerian breakfast—smooth, warm, and
+              naturally tangy. Pair with akara, moimoi, or buttered bread.
+            </p>
+            <ol id="recipeSteps" class="space-y-4 mt-4">
+              <!-- Populated by JS -->
+            </ol>
+          </div>
+
+          <!-- Proportions & Timer Side Card -->
+          <div class="lg:col-span-5 space-y-5">
+            <div
+              class="bg-cream-dark rounded-2xl p-6 border border-espresso/10"
+            >
+              <h4
+                class="font-display font-bold text-lg text-espresso mb-3 flex items-center gap-2"
+              >
+                <span
+                  class="w-6 h-6 rounded-full bg-terracotta text-cream text-xs flex items-center justify-center"
+                  >✦</span
+                >
+                Exact Proportions
+              </h4>
+              <ul
+                id="recipeIngredients"
+                class="space-y-2 text-sm text-espresso-mid"
+              >
+                <!-- Populated by JS -->
+              </ul>
+            </div>
+
+            <!-- Handy 2-Minute Serving Timer -->
+            <div
+              class="bg-espresso text-cream rounded-2xl p-6 text-center shadow"
+            >
+              <div
+                class="text-xs uppercase tracking-[0.2em] text-amber-gold font-bold mb-1"
+              >
+                Warm-Up &amp; Rest Timer
+              </div>
+              <div
+                id="timerDisplay"
+                class="font-display font-bold text-4xl tracking-wider my-2 text-cream"
+              >
+                02:00
+              </div>
+              <p class="text-xs text-cream/75 mb-4">
+                Let your freshly poured pap rest briefly for peak velvety
+                smoothness.
+              </p>
+              <div class="flex items-center justify-center gap-3">
+                <button
+                  id="timerToggleBtn"
+                  type="button"
+                  class="px-5 py-2 rounded-full bg-amber-sun hover:bg-amber-gold text-espresso font-bold text-sm transition-colors"
+                >
+                  Start Timer
+                </button>
+                <button
+                  id="timerResetBtn"
+                  type="button"
+                  class="px-4 py-2 rounded-full bg-cream/15 hover:bg-cream/25 text-cream font-semibold text-sm transition-colors"
+                >
+                  Reset
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. PRODUCT LINEUP / PACKS ==================== -->
+    <section
+      id="packs"
+      class="py-16 sm:py-24 bg-cream-dark/60 border-y border-espresso/10"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <div
+            class="text-xs font-bold uppercase tracking-[0.22em] text-terracotta mb-2"
+          >
+            Shop Ututuóma™
+          </div>
+          <h2
+            class="font-display font-bold text-3xl sm:text-4xl text-espresso mb-4"
+          >
+            Choose Your Morning Pack
+          </h2>
+          <p class="text-espresso-mid text-base sm:text-lg">
+            Sealed fresh in Port Harcourt by Elkadi Refreshers. Add packs to
+            your order bag to place a quick inquiry or order request.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8" id="productGrid">
+          <!-- Product cards rendered by JavaScript for single-source-of-truth cart sync -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. TESTIMONIALS / MORNING MOMENTS ==================== -->
+    <section class="py-16 sm:py-24 bg-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+          <div
+            class="text-xs font-bold uppercase tracking-[0.22em] text-terracotta mb-2"
+          >
+            Morning Moments
+          </div>
+          <h2
+            class="font-display font-bold text-3xl sm:text-4xl text-espresso mb-3"
+          >
+            Loved by Nigerian Families
+          </h2>
+          <p class="text-espresso-mid">
+            Warm words from homes enjoying Ututuóma™ every morning.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <article
+            class="reveal bg-cream-card rounded-3xl p-7 border border-espresso/10 shadow-warm flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="text-amber-sun text-lg mb-3"
+                aria-label="5 out of 5 stars"
+              >
+                ★★★★★
+              </div>
+              <p
+                class="text-espresso-mid text-sm sm:text-base leading-relaxed italic mb-6"
+              >
+                “The aroma takes me straight back to my grandmother’s kitchen.
+                Zero lumps, super smooth, and my kids actually ask for pap
+                before school now!”
+              </p>
+            </div>
+            <div
+              class="flex items-center gap-3 pt-4 border-t border-espresso/10"
+            >
+              <div
+                class="w-10 h-10 rounded-full bg-terracotta text-cream font-display font-bold flex items-center justify-center"
+              >
+                C
+              </div>
+              <div>
+                <div class="font-bold text-sm text-espresso">Chidinma O.</div>
+                <div class="text-xs text-espresso-mid">
+                  Port Harcourt, Rivers State
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="reveal bg-cream-card rounded-3xl p-7 border border-espresso/10 shadow-warm flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="text-amber-sun text-lg mb-3"
+                aria-label="5 out of 5 stars"
+              >
+                ★★★★★
+              </div>
+              <p
+                class="text-espresso-mid text-sm sm:text-base leading-relaxed italic mb-6"
+              >
+                “Finally a packaged pap that tastes genuinely fermented and
+                clean. Preparing it on busy weekday mornings takes less than
+                three minutes.”
+              </p>
+            </div>
+            <div
+              class="flex items-center gap-3 pt-4 border-t border-espresso/10"
+            >
+              <div
+                class="w-10 h-10 rounded-full bg-espresso text-amber-gold font-display font-bold flex items-center justify-center"
+              >
+                A
+              </div>
+              <div>
+                <div class="font-bold text-sm text-espresso">Adebayo M.</div>
+                <div class="text-xs text-espresso-mid">Lekki, Lagos</div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="reveal bg-cream-card rounded-3xl p-7 border border-espresso/10 shadow-warm flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="text-amber-sun text-lg mb-3"
+                aria-label="5 out of 5 stars"
+              >
+                ★★★★★
+              </div>
+              <p
+                class="text-espresso-mid text-sm sm:text-base leading-relaxed italic mb-6"
+              >
+                “We bought the 2kg Pantry Tin for our family gathering and
+                everyone kept asking where it was made. Rich flavor and very
+                neat packaging.”
+              </p>
+            </div>
+            <div
+              class="flex items-center gap-3 pt-4 border-t border-espresso/10"
+            >
+              <div
+                class="w-10 h-10 rounded-full bg-amber-sun text-espresso font-display font-bold flex items-center justify-center"
+              >
+                N
+              </div>
+              <div>
+                <div class="font-bold text-sm text-espresso">Ngozi E.</div>
+                <div class="text-xs text-espresso-mid">Abuja, FCT</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Zigzag Border -->
+    <div class="zigzag-border-footer" aria-hidden="true"></div>
+
+    <!-- ==================== 8. FOOTER & CONTACT DETAILS ==================== -->
+    <footer id="contact" class="bg-espresso text-cream pt-16 pb-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-cream/15"
+        >
+          <!-- Brand & Manufacturer Details -->
+          <div class="lg:col-span-5 space-y-4">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-full bg-cream flex items-center justify-center"
+              >
+                <svg
+                  viewBox="0 0 48 48"
+                  class="w-7 h-7"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M12 22C12 15.3726 17.3726 10 24 10C30.6274 10 36 15.3726 36 22"
+                    fill="#F4C453"
+                  />
+                  <path
+                    d="M9 24H39C39 33 32.5 39 24 39C15.5 39 9 33 9 24Z"
+                    fill="#C44E1D"
+                    stroke="#3B2010"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M13 24C13 26 35 26 35 24"
+                    stroke="#FFFBF2"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="font-display font-bold text-2xl text-amber-gold">
+                  Ututuóma<sup class="text-xs font-sans text-cream ml-0.5"
+                    >™</sup
+                  >
+                </div>
+                <div
+                  class="text-[11px] uppercase tracking-[0.2em] text-cream/70"
+                >
+                  Traditional Nigerian Pap
+                </div>
+              </div>
+            </div>
+
+            <p class="text-sm text-cream/80 leading-relaxed max-w-md">
+              A warm, wholesome start to every morning. Crafted with natural
+              whole corn for smooth, comforting bowls across Nigeria and beyond.
+            </p>
+
+            <div
+              class="bg-cream/5 border border-cream/15 rounded-2xl p-4 text-sm space-y-1"
+            >
+              <div
+                class="text-amber-gold font-bold text-xs uppercase tracking-wider mb-1"
+              >
+                Manufactured &amp; Marketed by
+              </div>
+              <div class="font-bold text-cream">Elkadi Refreshers</div>
+              <div class="text-cream/80">
+                27 Rurhwe Street, Rumuokwuta (Rupokwu),
+              </div>
+              <div class="text-cream/80">
+                Port Harcourt, Rivers State, Nigeria.
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="lg:col-span-3 space-y-3">
+            <h4 class="font-display font-bold text-lg text-amber-gold mb-2">
+              Explore
+            </h4>
+            <ul class="space-y-2.5 text-sm text-cream/80">
+              <li>
+                <a
+                  href="#heritage"
+                  class="hover:text-amber-gold transition-colors"
+                  >Our Heritage</a
+                >
+              </li>
+              <li>
+                <a href="#why" class="hover:text-amber-gold transition-colors"
+                  >Why Ututuóma™</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#prepare"
+                  class="hover:text-amber-gold transition-colors"
+                  >How to Prepare</a
+                >
+              </li>
+              <li>
+                <a href="#packs" class="hover:text-amber-gold transition-colors"
+                  >Product Packs</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="lg:col-span-4 space-y-3">
+            <h4 class="font-display font-bold text-lg text-amber-gold mb-2">
+              Morning Recipes &amp; Updates
+            </h4>
+            <p class="text-sm text-cream/80">
+              Join our mailing list for traditional Nigerian breakfast ideas,
+              special offers, and new pack alerts.
+            </p>
+            <form
+              id="newsletterForm"
+              class="flex flex-col sm:flex-row gap-2.5 pt-1"
+            >
+              <input
+                type="email"
+                id="newsletterEmail"
+                required
+                placeholder="Enter your email"
+                class="flex-1 px-4 py-3 rounded-full bg-cream/10 border border-cream/25 text-cream placeholder:text-cream/50 text-sm focus:outline-none focus:ring-2 focus:ring-amber-sun"
+              />
+              <button
+                type="submit"
+                class="px-6 py-3 rounded-full bg-terracotta hover:bg-terracotta-light text-cream font-bold text-sm transition-colors whitespace-nowrap"
+              >
+                Subscribe
+              </button>
+            </form>
+            <p
+              id="newsletterMsg"
+              class="text-xs text-amber-gold hidden font-medium pt-1"
+            ></p>
+          </div>
+        </div>
+
+        <div
+          class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream/65"
+        >
+          <div>© 2026 Ututuóma™ / Elkadi Refreshers. All rights reserved.</div>
+          <div class="text-center sm:text-right space-y-0.5">
+            <div>Proudly crafted in Port Harcourt, Nigeria.</div>
+            <div class="text-amber-gold/90">
+              Website designed and managed by Goodspell Media
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==================== 9. SLIDE-OUT ORDER BAG / CART DRAWER ==================== -->
+    <div
+      id="cartOverlay"
+      class="fixed inset-0 z-50 bg-espresso/60 backdrop-blur-xs hidden transition-opacity"
+    ></div>
+    <aside
+      id="cartDrawer"
+      class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-cream-card shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col"
+    >
+      <!-- Drawer Header -->
+      <div
+        class="px-6 py-5 border-b border-espresso/10 flex items-center justify-between bg-cream"
+      >
+        <div>
+          <h3 class="font-display font-bold text-xl text-espresso">
+            Your Order Bag
+          </h3>
+          <p class="text-xs text-espresso-mid">Ututuóma™ — Elkadi Refreshers</p>
+        </div>
+        <button
+          id="closeCartBtn"
+          type="button"
+          aria-label="Close order bag"
+          class="p-2 rounded-full bg-cream-dark hover:bg-amber-gold/40 text-espresso transition-colors"
+        >
+          <svg
+            class="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Cart Items List -->
+      <div
+        id="cartItems"
+        class="flex-1 overflow-y-auto custom-scroll p-6 space-y-4"
+      >
+        <!-- Rendered dynamically by JS -->
+      </div>
+
+      <!-- Cart Footer, Paystack Checkout Template & Order Request Form -->
+      <div class="border-t border-espresso/10 bg-cream p-6 space-y-4">
+        <div class="space-y-1.5 text-sm">
+          <div class="flex items-center justify-between text-espresso-mid">
+            <span>Estimated Subtotal</span>
+            <span id="cartSubtotal" class="font-semibold text-espresso"
+              >₦0</span
+            >
+          </div>
+          <div class="flex items-center justify-between text-espresso-mid">
+            <span>VAT (7.5%)</span>
+            <span id="cartVat" class="font-semibold text-espresso">₦0</span>
+          </div>
+          <div
+            class="flex items-center justify-between text-base pt-2 border-t border-espresso/10"
+          >
+            <span class="font-semibold text-espresso-mid">Total</span>
+            <span
+              id="cartTotal"
+              class="font-display font-bold text-2xl text-terracotta"
+              >₦0</span
+            >
+          </div>
+        </div>
+
+        <form id="orderForm" class="space-y-3">
+          <input
+            type="text"
+            id="customerName"
+            required
+            placeholder="Your full name"
+            class="w-full px-4 py-2.5 rounded-xl bg-cream-card border border-espresso/20 text-sm text-espresso focus:outline-none focus:ring-2 focus:ring-terracotta"
+          />
+          <input
+            type="tel"
+            id="customerPhone"
+            required
+            placeholder="Phone / WhatsApp number"
+            class="w-full px-4 py-2.5 rounded-xl bg-cream-card border border-espresso/20 text-sm text-espresso focus:outline-none focus:ring-2 focus:ring-terracotta"
+          />
+          <input
+            type="email"
+            id="customerEmail"
+            placeholder="Email address (required for Paystack)"
+            class="w-full px-4 py-2.5 rounded-xl bg-cream-card border border-espresso/20 text-sm text-espresso focus:outline-none focus:ring-2 focus:ring-terracotta"
+          />
+
+          <!-- Paystack Cart Payment Template Button -->
+          <button
+            id="paystackCheckoutBtn"
+            type="button"
+            disabled
+            class="w-full py-3.5 rounded-full bg-espresso hover:bg-espresso-mid text-amber-gold font-bold text-sm shadow transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+          >
+            Pay with Paystack
+          </button>
+
+          <button
+            id="submitOrderBtn"
+            type="submit"
+            class="w-full py-3 rounded-full bg-terracotta hover:bg-terracotta-dark text-cream font-bold text-sm shadow-warm transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+          >
+            Submit Order Request
+          </button>
+        </form>
+      </div>
+    </aside>
+
+    <!-- ==================== 10. CONFIRMATION MODAL (No alert()) ==================== -->
+    <div
+      id="confirmModal"
+      class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-espresso/65 backdrop-blur-xs"
+    >
+      <div
+        class="bg-cream-card rounded-3xl max-w-md w-full p-7 sm:p-8 text-center border-2 border-amber-sun/60 shadow-2xl"
+      >
+        <div
+          class="w-16 h-16 mx-auto mb-4 rounded-full bg-amber-gold/30 text-terracotta flex items-center justify-center text-3xl"
+        >
+          ✓
+        </div>
+        <h3 class="font-display font-bold text-2xl text-espresso mb-2">
+          Order Request Received!
+        </h3>
+        <p
+          id="confirmModalText"
+          class="text-sm text-espresso-mid leading-relaxed mb-6"
+        >
+          Thank you for choosing Ututuóma™. Elkadi Refreshers will contact you
+          shortly to confirm delivery and payment details.
+        </p>
+        <button
+          id="closeModalBtn"
+          type="button"
+          class="px-8 py-3 rounded-full bg-terracotta hover:bg-terracotta-dark text-cream font-bold text-sm transition-colors"
+        >
+          Back to Website
+        </button>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div
+      id="toast"
+      class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[70] px-5 py-3 rounded-full bg-espresso text-cream text-sm font-semibold shadow-xl opacity-0 pointer-events-none transition-all duration-300"
+    >
+      Added to your order bag
+    </div>
+
+    <!-- Isolated Application Script -->
+    <script src="script.js" defer></script>
+  </body>
+</html>
