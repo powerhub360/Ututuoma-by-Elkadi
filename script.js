@@ -10,7 +10,7 @@ const PRODUCTS = [
     id: "pouch-500",
     name: "500g Family Pouch",
     tag: "Everyday Favorite",
-    price: 2500,
+    price: 200,
     servings: "Approx. 8–10 bowls",
     desc: "Compact, resealable stand-up pouch ideal for singles, couples, and first-time tasters.",
     badgeColor: "bg-amber-gold/30 text-espresso",
