@@ -93,7 +93,7 @@ const RECIPES = {
 
 // Paystack configuration placeholder (replace with live/test public key from Paystack Dashboard)
 const PAYSTACK_CONFIG = {
-  publicKey: "pk_test_8e744a2f8353a48075e2980aad95674dc5958e1d",
+  publicKey: "pk_live_368cd1ad962881dfe0fa5823b7e729a33c5cce64",
   currency: "NGN",
 };
 
